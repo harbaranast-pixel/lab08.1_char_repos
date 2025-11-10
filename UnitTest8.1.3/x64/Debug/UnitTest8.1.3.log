@@ -1,0 +1,9 @@
+﻿  pch.cpp
+  UnitTest8.1.3.cpp
+C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.char\lab_8.1.char\lab_08_1_char.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest8.1.3.cpp')
+      C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.char\lab_8.1.char\lab_08_1_char.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+     Creating library C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.char\x64\Debug\UnitTest8.1.3.lib and object C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.char\x64\Debug\UnitTest8.1.3.exp
+  UnitTest8.1.3.vcxproj -> C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.char\x64\Debug\UnitTest8.1.3.dll
